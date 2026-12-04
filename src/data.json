@@ -1,0 +1,43 @@
+{
+  "rootId": "me",
+  "nodes": [
+    { "id": "me", "name": "Alex Morgan", "kind": "person" },
+    { "id": "laptop", "name": "Alex's Laptop", "kind": "device", "parentId": "me" },
+    { "id": "phone", "name": "Alex's Phone", "kind": "device", "parentId": "me" },
+    { "id": "acme", "name": "Acme Corp", "kind": "group", "parentId": "me" },
+    { "id": "eng", "name": "Engineering", "kind": "group", "parentId": "acme" },
+    { "id": "design", "name": "Design", "kind": "group", "parentId": "acme" },
+    { "id": "ops", "name": "Operations", "kind": "group", "parentId": "acme" },
+    { "id": "family", "name": "Family", "kind": "group" },
+    { "id": "sam", "name": "Sam Lee", "kind": "person" },
+    { "id": "jo", "name": "Jo Patel", "kind": "person" },
+    { "id": "kim", "name": "Kim Nguyen", "kind": "person" },
+    { "id": "riley", "name": "Riley Chen", "kind": "person" },
+    { "id": "taylor", "name": "Taylor Brooks", "kind": "person" },
+    { "id": "jordan", "name": "Jordan Diaz", "kind": "person" },
+    { "id": "casey", "name": "Casey Morgan", "kind": "person" },
+    { "id": "pat", "name": "Pat Morgan", "kind": "person" },
+    { "id": "drew", "name": "Drew Hall", "kind": "person" }
+  ],
+  "edges": [
+    { "from": "me", "to": "sam", "kind": "association" },
+    { "from": "me", "to": "jo", "kind": "association" },
+    { "from": "me", "to": "kim", "kind": "association" },
+    { "from": "me", "to": "riley", "kind": "association" },
+    { "from": "me", "to": "casey", "kind": "association" },
+    { "from": "me", "to": "pat", "kind": "association" },
+    { "from": "sam", "to": "jo", "kind": "association" },
+    { "from": "sam", "to": "drew", "kind": "association" },
+    { "from": "kim", "to": "taylor", "kind": "association" },
+    { "from": "eng", "to": "me", "kind": "membership" },
+    { "from": "eng", "to": "sam", "kind": "membership" },
+    { "from": "eng", "to": "jo", "kind": "membership" },
+    { "from": "eng", "to": "riley", "kind": "membership" },
+    { "from": "design", "to": "kim", "kind": "membership" },
+    { "from": "design", "to": "taylor", "kind": "membership" },
+    { "from": "ops", "to": "jordan", "kind": "membership" },
+    { "from": "family", "to": "me", "kind": "membership" },
+    { "from": "family", "to": "casey", "kind": "membership" },
+    { "from": "family", "to": "pat", "kind": "membership" }
+  ]
+}
