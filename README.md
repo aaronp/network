@@ -1,6 +1,6 @@
 # network
 
-Network and hierarchy views of people, groups and devices.
+[Network and hierarchy views of people, groups and devices.](https://aaronp.github.io/network/)
 
 ```
 make dev    # serve on http://localhost:5173
